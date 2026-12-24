@@ -7,7 +7,7 @@
 <p align="center">A local-first personal memory system: extracts structured signals from Feishu/Lark and AI coding sessions, builds a knowledge graph on your machine, and serves it to any agent over MCP.</p>
 
 <p align="center">
-  <a href="README.md">简体中文</a> | English
+  <a href="README.md">简体中文</a> | English | <a href="https://github.com/AndreLYL/wechat2dot/blob/main/docs/COMMUNITY.md">WeChat group QR code</a>
 </p>
 
 <p align="center">
@@ -159,6 +159,17 @@ Memkin's design and implementation benefited from these projects:
 Compared to them, Memkin focuses on: capturing Chinese workplace tools (Feishu/Lark), local-first with zero cloud dependency, and agent read/write over MCP.
 
 ## Contributing
+
+<details>
+<summary>Join the AI Native WeChat group (expand to scan)</summary>
+
+Share how you use Memkin to organize conversations, search your personal knowledge graph or share memories across agents through MCP.
+
+<img src="https://raw.githubusercontent.com/AndreLYL/wechat2dot/main/docs/assets/wechat-group.png" alt="AI Native WeChat group invitation QR code" width="240">
+
+[Check the latest QR code and expiration date](https://github.com/AndreLYL/wechat2dot/blob/main/docs/COMMUNITY.md). Remove private conversations and personal details from examples before posting.
+
+</details>
 
 Bug reports and feature requests: [issues](https://github.com/AndreLYL/memkin/issues). Development workflow: [CONTRIBUTING.md](CONTRIBUTING.md).
 
