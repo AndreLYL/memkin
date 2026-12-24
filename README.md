@@ -7,7 +7,7 @@
 <p align="center">本地优先的个人记忆系统：从飞书与 AI 编程会话中提取结构化信号，构建本机知识图谱，通过 MCP 供任何 Agent 读写。</p>
 
 <p align="center">
-  简体中文 | <a href="README.en.md">English</a>
+  简体中文 | <a href="README.en.md">English</a> | <a href="https://github.com/AndreLYL/wechat2dot/blob/main/docs/COMMUNITY.md">微信交流群二维码</a>
 </p>
 
 <p align="center">
@@ -158,6 +158,17 @@ Memkin 的设计与实现受益于以下项目：
 与它们相比，Memkin 侧重：飞书等中国职场工具的采集、本地优先零云依赖、Agent 经 MCP 读写。
 
 ## 贡献
+
+<details>
+<summary>加入 AI Native 微信交流群（展开扫码）</summary>
+
+欢迎聊聊你如何用 Memkin 整理会话、检索个人记忆，或通过 MCP 让不同的 Agent 共用记忆。
+
+<img src="https://raw.githubusercontent.com/AndreLYL/wechat2dot/main/docs/assets/wechat-group.png" alt="AI Native 微信交流群邀请二维码" width="240">
+
+[查看最新二维码和有效期](https://github.com/AndreLYL/wechat2dot/blob/main/docs/COMMUNITY.md)。分享示例时，请先隐去私人对话和个人信息。
+
+</details>
 
 Bug 报告和功能建议请提交 [issue](https://github.com/AndreLYL/memkin/issues)。开发流程见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
